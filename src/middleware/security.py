@@ -44,8 +44,6 @@ class JWTMiddleware:
                 content={"detail": "Missing or invalid authorization header"},
             )
 
-
-
         token = auth_header.split(" ")[1]
 
         db = next(get_db())

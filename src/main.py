@@ -33,6 +33,7 @@ app.include_router(plaid_router, prefix=settings.API_V1_STR, tags=["Plaid"])
 app.include_router(auth_router, prefix=settings.API_V1_STR, tags=["Auth"])
 app.include_router(user_router, prefix=settings.API_V1_STR, tags=["Users"])
 
+
 # Root endpoint
 @app.get("/")
 def read_root():
